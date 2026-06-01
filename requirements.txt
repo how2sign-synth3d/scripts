@@ -1,0 +1,9 @@
+# Third-party Python deps for scripts/vis_fit.py.
+# (System-side: ffmpeg-capable OpenCV backend + `curl` for the SMPL-H
+# download; libEGL/Mesa for headless pyrender.)
+numpy
+opencv-python
+pyrender
+tqdm
+transformations
+trimesh
